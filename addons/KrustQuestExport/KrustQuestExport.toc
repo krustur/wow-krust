@@ -1,0 +1,6 @@
+## Interface: 16001
+## Title: Krust Quest Export
+## Notes: Opens a window with copyable text listing your completed and active quest IDs for use outside the game.
+## Author: krustur
+## Version: 1.0.0
+KrustQuestExport.lua
